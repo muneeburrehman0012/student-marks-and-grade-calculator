@@ -1,0 +1,48 @@
+.body1{
+    background-color: currentColor;
+    border-style: solid;
+    margin-left: 530px;
+}
+
+* {
+    margin: 0;
+    padding: 3px;
+    box-sizing: border-box;
+}
+
+body {
+    background: darkgray;
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+        width: 1000px;
+       height: 1200px;
+}
+
+.container {
+    flex: 0 1 700px;
+    margin: auto;
+    padding: 5px;
+    background-color: whitesmoke;
+}
+
+.screen-body-item {
+    flex: 1;
+    padding: 0;
+}
+
+input {
+    margin: 10px 10px 10px;
+}
+
+.showdata {
+    color: black;
+    font-size: 1.2rem;
+    padding-top: 10px;
+    padding-bottom: 0;
+}
+.form-control{
+    padding-left: 100px;
+} 
+.form-button{
+    border-style: solid;
+}
